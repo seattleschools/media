@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <base target="_top" />
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Study Resources Portal</title>
+
+        <!-- Google Fonts for modern typography -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+            rel="stylesheet"
+        />
+
+        <style>
+            :root {
+                --bg-color: #0d1117;
+                --card-bg: #161b22;
+                --border-color: #30363d;
+                --accent-color: #58a6ff;
+                --accent-hover: #1f6feb;
+                --text-main: #c9d1d9;
+                --text-heading: #ffffff;
+                --text-muted: #8b949e;
+                --warning-color: #f85149;
+            }
+
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                font-family:
+                    "Inter",
+                    -apple-system,
+                    BlinkMacSystemFont,
+                    sans-serif;
+                background-color: var(--bg-color);
+                color: var(--text-main);
+                padding: 24px;
+                line-height: 1.6;
+            }
+
+            .container {
+                max-width: 900px;
+                margin: 0 auto;
+            }
+
+            /* Navigation Tabs */
+            .tab-navigation {
+                display: flex;
+                gap: 8px;
+                background-color: var(--card-bg);
+                padding: 6px;
+                border-radius: 12px;
+                border: 1px solid var(--border-color);
+                margin-bottom: 20px;
+                overflow-x: auto;
+            }
+
+            .tab-button {
+                flex: 1;
+                padding: 12px 18px;
+                cursor: pointer;
+                background-color: transparent;
+                color: var(--text-muted);
+                border: none;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 0.9rem;
+                transition: all 0.2s ease;
+                white-space: nowrap;
+            }
+
+            .tab-button:hover {
+                color: var(--text-heading);
+                background-color: rgba(255, 255, 255, 0.05);
+            }
+
+            .tab-button.active {
+                background-color: var(--accent-hover);
+                color: #ffffff;
+                box-shadow: 0 4px 12px rgba(31, 111, 235, 0.3);
+            }
+
+            /* Tab Content Panels */
+            .tab-content {
+                display: none;
+                background-color: var(--card-bg);
+                padding: 28px;
+                border-radius: 12px;
+                border: 1px solid var(--border-color);
+                animation: fadeIn 0.25s ease-in-out;
+            }
+
+            .tab-content.active {
+                display: block;
+            }
+
+            @keyframes fadeIn {
+                from {
+                    opacity: 0;
+                    transform: translateY(4px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            /* Typography & Elements */
+            h1.main-title {
+                font-size: 2.5rem;
+                font-weight: 800;
+                color: var(--text-heading);
+                letter-spacing: -0.02em;
+                margin-bottom: 8px;
+                background: linear-gradient(135deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #9400d3);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+            }
+
+            h1.sub-title {
+                font-size: 1.8rem;
+                color: var(--text-heading);
+                margin-bottom: 8px;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+                color: var(--text-heading);
+                margin: 12px 0;
+            }
+
+            h3 {
+                font-size: 1.1rem;
+                color: var(--text-muted);
+                margin-bottom: 6px;
+            }
+
+            p {
+                margin-bottom: 12px;
+            }
+
+            a {
+                color: var(--accent-color);
+                text-decoration: none;
+                transition: color 0.2s ease;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+            small {
+                display: block;
+                margin-top: 20px;
+                padding-top: 12px;
+                border-top: 1px solid var(--border-color);
+                color: var(--text-muted);
+                font-size: 0.8rem;
+            }
+
+            .link-item {
+                padding: 12px 14px;
+                margin-bottom: 10px;
+                border: 1px solid var(--border-color);
+                border-radius: 8px;
+                background-color: rgba(255, 255, 255, 0.02);
+            }
+
+            .link-title {
+                font-size: 1rem;
+                font-weight: 600;
+                color: var(--text-heading);
+                word-break: break-all;
+                margin-bottom: 4px;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Normal Dashboard Container -->
+        <div id="main-portal" class="container">
+            <!-- Navigation Bar -->
+            <div class="tab-navigation">
+                <button class="tab-button active" onclick="openTab(event, 'section1')">Home</button>
+                <button class="tab-button" onclick="openTab(event, 'section3')">Links</button>
+                <button class="tab-button" onclick="openTab(event, 'section5')">Blog</button>
+            </div>
+
+            <!-- Section 1: Home -->
+            <div id="section1" class="tab-content active">
+                <h1 class="main-title">i love studying v7 ┌(・。・)┘♪</h1>
+                <h1 class="sub-title">||~~110,000,334 WORKING LINKS~~||</h1>
+                <h2>SHARE THIS WITH EVERYONE!!!! (tinyurl.com/ilovestudyingv7)</h2>
+                <h2><a href="https://drive.google.com/drive/folders/1uSpXcHtyLfIEkPC_Vdvn96GKqlKKdCt9?usp=sharing" target="_blank" rel="noopener noreferrer">110 MILLION LINKS! [katyisd only]</a></h2>
+                <h2><a href="https://discord.gg/85z7g3YXJg" target="_blank" rel="noopener noreferrer">join my discord pls</a></h2>
+                <p>also its in beta rn so there might be errors or stuff i need to fix</p>
+                <small
+                    >©CaptainCSS 2026 -- <strong>FOR EDUCATIONAL PURPOSES ONLY</strong> -- unofficial collab with josh [ifykyk]</small
+                >
+                <div id="JFWebsiteWidget-01a11d348298700082dc38f2dfb71ddeaa57"></div>
+                <script src="https://www.jotform.com/website-widgets/embed/01a11d348298700082dc38f2dfb71ddeaa57" defer></script>
+            </div>
+
+            <!-- Section 3: Links -->
+            <div id="section3" class="tab-content">
+                <h3>Links</h3>
+
+                <div id="links-txt-list">Loading links.txt...</div>
+            </div>
+
+            <!-- Section 5: Blog -->
+            <div id="section5" class="tab-content">
+                <h1><a href="https://padlet.com/captain_css/captaincss-s-blog-s024p8aza8r6htjata7e" target="_blank" rel="noopener noreferrer">CHECK MY BLOG FOR UPDATES!</a></h1>
+                <p>here is a preview, but i recommend going to the real website above.</p>
+                <div class="padlet-embed" style="border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;width:100%;background:#F4F4F4"><p style="padding:0;margin:0"><iframe src="https://padlet.com/embed/s024p8aza8r6htjata7e" frameborder="0" allow="camera;microphone;geolocation;display-capture;clipboard-write" style="width:100%;height:608px;display:block;padding:0;margin:0"></iframe></p></div>
+            </div>
+        </div>
+
+        <script>
+            // Tab Switcher Function
+            function openTab(evt, tabId) {
+                var contents = document.getElementsByClassName("tab-content");
+                for (var i = 0; i < contents.length; i++) {
+                    contents[i].classList.remove("active");
+                }
+
+                var buttons = document.getElementsByClassName("tab-button");
+                for (var i = 0; i < buttons.length; i++) {
+                    buttons[i].classList.remove("active");
+                }
+
+                document.getElementById(tabId).classList.add("active");
+                evt.currentTarget.classList.add("active");
+            }
+
+            // Load links from raw GitHub links.txt (works when opened via file://)
+            async function loadLinksFromTxt() {
+                const container = document.getElementById("links-txt-list");
+                if (!container) return;
+
+                const linksUrl =
+                    "https://raw.githubusercontent.com/CaptainCSS/i-love-studying-v7/refs/heads/main/assets/links.txt";
+
+                try {
+                    const response = await fetch(linksUrl, { cache: "no-store" });
+                    if (!response.ok) {
+                        throw new Error("HTTP " + response.status);
+                    }
+
+                    const text = await response.text();
+                    const urls = text
+                        .split(/\r?\n/)
+                        .map((line) => line.trim())
+                        .filter((line) => line.length > 0 && /^https?:\/\//i.test(line));
+
+                    container.innerHTML = "";
+
+                    if (urls.length === 0) {
+                        container.textContent = "No valid links found in links.txt.";
+                        return;
+                    }
+
+                    urls.forEach((url) => {
+                        const item = document.createElement("div");
+                        item.className = "link-item";
+
+                        const title = document.createElement("div");
+                        title.className = "link-title";
+                        title.textContent = url;
+
+                        const anchor = document.createElement("a");
+                        anchor.href = url;
+                        anchor.target = "_blank";
+                        anchor.rel = "noopener noreferrer";
+                        anchor.textContent = "Open in New Tab";
+
+                        item.appendChild(title);
+                        item.appendChild(anchor);
+                        container.appendChild(item);
+                    });
+                } catch (err) {
+                    container.textContent =
+                        "Could not load links.txt (" + err.message + "). Check that raw.githubusercontent.com is reachable on your network.";
+                }
+            }
+
+            window.addEventListener("DOMContentLoaded", loadLinksFromTxt);
+        </script>
+        <script>
+            window.addEventListener("beforeunload", (event) => {
+              event.preventDefault();
+              event.returnValue = true;
+            });
+        </script>
+    </body>
+</html>
