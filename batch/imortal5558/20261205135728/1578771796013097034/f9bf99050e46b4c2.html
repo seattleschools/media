@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SGS OS</title>
+<link rel="icon" id="fav" href="data:image/png;base64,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">
+<style>
+html,body{margin:0;height:100%;background:#000;color:#f5f5f5;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow:hidden}
+#os{position:fixed;inset:0;width:100%;height:100%;border:0;background:#000;display:none}
+#boot{position:fixed;inset:0;display:grid;place-items:center;text-align:center;padding:20px;box-sizing:border-box;background:#000}
+#boot[hidden],#err[hidden]{display:none}
+.logo{width:96px;height:96px;border:3px solid #eee;margin:0 auto 22px;position:relative;display:flex;align-items:flex-end;justify-content:center;font:700 40px Arial,sans-serif;letter-spacing:-4px;padding:0 4px 1px;box-sizing:border-box}
+.logo:after{content:"";position:absolute;width:12px;height:12px;background:#fff;border-radius:50%;right:7px;top:7px}
+#st{font-size:13px;color:#aaa;min-height:18px}
+.bar{width:220px;height:3px;background:#222;margin:14px auto 0;overflow:hidden}
+.bar i{display:block;height:100%;width:40%;background:#f5f5f5;animation:slide 1.2s ease-in-out infinite}
+@keyframes slide{0%{margin-left:-40%}100%{margin-left:100%}}
+#err{max-width:520px;margin:18px auto 0;text-align:left;font-size:12px;line-height:1.6;color:#ccc;border:1px solid #555;padding:12px 14px}
+#err b{color:#fff}
+#err ul{margin:8px 0;padding-left:18px;color:#999}
+button,a.btn{display:inline-block;margin:8px 8px 0 0;background:#050505;color:#fff;border:1px solid #eee;padding:8px 14px;font:inherit;font-size:12px;cursor:pointer;text-decoration:none}
+button:hover,a.btn:hover{background:#fff;color:#000}
+</style>
+</head>
+<body>
+<div id="boot">
+  <div>
+    <div class="logo" aria-label="SGS logo">SGS.</div>
+    <div id="st" role="status">Starting…</div>
+    <div class="bar" id="bar"><i></i></div>
+    <div id="err" hidden></div>
+  </div>
+</div>
+<iframe id="os" title="SGS OS" allow="fullscreen; autoplay; gamepad; clipboard-read; clipboard-write; microphone; camera; picture-in-picture" allowfullscreen></iframe>
+
+<script>
+/* SGS OS auto loader.
+   Finds the newest index.svg in the GitHub repo and runs it. Nothing here needs updating when the OS does:
+   just push a new index.svg to the repo. */
+const REPO   = "Junifer-sgs/SGS-OS";
+const BRANCH = "main";
+const FILE   = "index.svg";        // file in the repo root (use "folder/index.svg" for a sub-folder)
+
+// Where to look, in order. %R = repo, %V = commit or branch, %F = file.
+// A third value of "sha" means that source only works with a commit id (not a branch name).
+const HOSTS = [
+  ["jsDelivr",          "https://cdn.jsdelivr.net/gh/%R@%V/%F"],
+  ["jsDelivr Fastly",   "https://fastly.jsdelivr.net/gh/%R@%V/%F"],
+  ["jsDelivr Gcore",    "https://gcore.jsdelivr.net/gh/%R@%V/%F"],
+  ["jsDelivr Testing",  "https://testingcf.jsdelivr.net/gh/%R@%V/%F"],
+  ["Githack CDN",       "https://rawcdn.githack.com/%R/%V/%F", "sha"],
+  ["Githack",           "https://raw.githack.com/%R/%V/%F"],
+  ["GitHub Raw",        "https://raw.githubusercontent.com/%R/%V/%F"]
+];
+const STALL_MS  = 20000;           // give up on a source if no data arrives for this long
+const CACHE_KEY = "https://sgs-os.local/index.svg";
+const CACHE     = "sgs-os-loader-v1";
+
+const $ = id => document.getElementById(id);
+const say = t => { $("st").textContent = t; };
+
+function srcUrl(tpl, ref) {
+  return tpl.replace("%R", REPO).replace("%V", ref).replace("%F", FILE.split("/").map(encodeURIComponent).join("/"));
+}
+
+// The newest commit on the branch. jsDelivr caches a branch for hours, but a commit id is always current.
+async function latestSha() {
+  try {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 5000);
+    const r = await fetch("https://api.github.com/repos/" + REPO + "/commits/" + BRANCH, { cache: "no-store", signal: ctl.signal });
+    clearTimeout(t);
+    if (!r.ok) return null;
+    const j = await r.json();
+    return /^[0-9a-f]{40}$/.test(j.sha) ? j.sha : null;
+  } catch { return null; }
+}
+
+// Download one source, showing progress, failing if it stalls, and checking that it really is an SVG.
+async function download(url, label, bust) {
+  const ctl = new AbortController();
+  let timer;
+  const arm = () => { clearTimeout(timer); timer = setTimeout(() => ctl.abort(), STALL_MS); };
+  arm();
+  try {
+    const r = await fetch(bust ? url + "?t=" + Date.now() : url, { cache: bust ? "no-store" : "default", signal: ctl.signal });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const chunks = [];
+    let got = 0;
+    if (r.body && r.body.getReader) {
+      const rd = r.body.getReader();
+      for (;;) {
+        const { done, value } = await rd.read();
+        if (done) break;
+        chunks.push(value); got += value.length; arm();
+        say("Downloading from " + label + "… " + (got / 1048576).toFixed(1) + " MB");
+      }
+    } else { const b = await r.blob(); chunks.push(b); got = b.size; }
+    if (got < 1000) throw new Error("file is empty");
+    const blob = new Blob(chunks, { type: "image/svg+xml" });
+    if (!/<svg[\s>]/i.test(await blob.slice(0, 4096).text())) throw new Error("that is not an SVG file");
+    return blob;
+  } finally { clearTimeout(timer); }
+}
+
+async function saveCache(blob) {
+  try { const c = await caches.open(CACHE); await c.put(CACHE_KEY, new Response(blob, { headers: { "Content-Type": "image/svg+xml" } })); } catch {}
+}
+async function readCache() {
+  try {
+    const c = await caches.open(CACHE), r = await c.match(CACHE_KEY);
+    return r ? new Blob([await r.blob()], { type: "image/svg+xml" }) : null;
+  } catch { return null; }
+}
+
+// Newest commit first, then the branch name; every host for each. Falls back to the last saved copy.
+async function getSvg() {
+  say("Looking for the latest " + FILE + "…");
+  const sha = await latestSha();
+  const refs = sha ? [sha, BRANCH] : [BRANCH];
+  const tried = [];
+  const dead = new Set();   // sources that could not even be reached, so they are not tried again
+  for (const ref of refs) {
+    for (const [label, tpl, only] of HOSTS) {
+      if ((only === "sha" && ref === BRANCH) || dead.has(label)) continue;
+      try {
+        say("Trying " + label + "…");
+        const blob = await download(srcUrl(tpl, ref), label, ref === BRANCH);
+        saveCache(blob);
+        return { blob, tried, cached: false };
+      } catch (e) {
+        tried.push(label + (ref === BRANCH ? "" : " (latest commit)") + ": " + (e && e.name === "AbortError" ? "timed out" : (e && e.message) || "failed"));
+        if (e && (e.name === "TypeError" || e.name === "AbortError")) dead.add(label);   // blocked or stalled: skip it next round
+      }
+    }
+  }
+  const saved = await readCache();
+  return { blob: saved, tried, cached: !!saved };
+}
+
+function showError(tried) {
+  $("bar").hidden = true;
+  say("Couldn't load SGS OS");
+  const e = $("err");
+  e.hidden = false;
+  e.replaceChildren();
+  const b = document.createElement("b"); b.textContent = "Could not get " + FILE + " from GitHub.";
+  const ul = document.createElement("ul");
+  tried.forEach(t => { const li = document.createElement("li"); li.textContent = t; ul.append(li); });
+  const tip = document.createElement("div");
+  tip.textContent = "Your network may be blocking these sources, or the file isn't in the repo yet. Try again in a moment.";
+  const retry = document.createElement("button"); retry.type = "button"; retry.textContent = "Try again"; retry.onclick = () => boot();
+  const repo = document.createElement("a"); repo.className = "btn"; repo.href = "https://github.com/" + REPO; repo.target = "_blank"; repo.rel = "noopener"; repo.textContent = "Open the repo";
+  e.append(b, ul, tip, retry, repo);
+}
+
+// Keep the browser tab's name and icon in step with SGS OS (Tab Cloak changes them inside the frame).
+function innerDoc(f) {
+  try { const h = f.contentDocument.getElementById("html-frame"); return h && h.contentDocument; } catch { return null; }
+}
+function syncTab(f) {
+  let icon = $("fav").href;
+  setInterval(() => {
+    const d = innerDoc(f);
+    if (!d) return;
+    try {
+      if (d.title && d.title !== document.title) document.title = d.title;
+      const l = d.querySelector('link[rel~="icon"]');
+      if (l && l.href && l.href !== icon) {
+        icon = l.href;
+        const n = document.createElement("link"); n.id = "fav"; n.rel = "icon"; n.href = icon;
+        $("fav").replaceWith(n);
+      }
+    } catch {}
+  }, 1000);
+}
+
+// Hide the loading screen once the OS inside the frame has actually drawn something.
+function whenReady(f) {
+  const t0 = Date.now();
+  const iv = setInterval(() => {
+    let ready = false;
+    const d = innerDoc(f);
+    try { ready = !!(d && d.readyState === "complete" && d.body && d.body.children.length > 0 && f.contentDocument.getElementById("html-frame").hasAttribute("srcdoc")); } catch { ready = Date.now() - t0 > 3000; }
+    if (ready || Date.now() - t0 > 45000) { clearInterval(iv); $("boot").hidden = true; }
+  }, 250);
+}
+
+function run(blob) {
+  say("Starting SGS OS…");
+  const f = $("os");
+  f.onload = () => { f.style.display = "block"; whenReady(f); syncTab(f); };
+  f.src = URL.createObjectURL(blob);
+}
+
+let booting = false;
+async function boot() {
+  if (booting) return;
+  booting = true;
+  $("err").hidden = true; $("bar").hidden = false;
+  try {
+    const { blob, tried, cached } = await getSvg();
+    if (!blob) { showError(tried); return; }
+    if (cached) say("Couldn't reach GitHub, starting the last saved copy…");
+    run(blob);
+  } catch (e) { showError([String(e && e.message || e)]); }
+  finally { booting = false; }
+}
+boot();
+</script>
+</body>
+</html>
